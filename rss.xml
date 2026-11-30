@@ -5,8 +5,17 @@
     <link>https://atptarbes.fr/blog/</link>
     <description>Conseils de coachs diplômés sur la préparation physique, l'entraînement fonctionnel et le sport à Tarbes et dans les Hautes-Pyrénées.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://atptarbes.fr/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Optimisez votre entraînement hivernal à Tarbes</title>
+      <link>https://atptarbes.fr/blog/entrainement-hiver-tarbes/</link>
+      <guid isPermaLink="true">https://atptarbes.fr/blog/entrainement-hiver-tarbes/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0200</pubDate>
+      <category>Préparation physique</category>
+      <description>Découvrez comment maintenir votre forme et motivation à Tarbes durant l'hiver avec nos conseils d'entraînement.</description>
+    </item>
 
     <item>
       <title>Découvrez les parcours de running à Tarbes</title>
