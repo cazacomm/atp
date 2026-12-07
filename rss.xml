@@ -5,8 +5,17 @@
     <link>https://atptarbes.fr/blog/</link>
     <description>Conseils de coachs diplômés sur la préparation physique, l'entraînement fonctionnel et le sport à Tarbes et dans les Hautes-Pyrénées.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://atptarbes.fr/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Alimentation et sport : le duo gagnant à Tarbes</title>
+      <link>https://atptarbes.fr/blog/nutrition-sport-tarbes/</link>
+      <guid isPermaLink="true">https://atptarbes.fr/blog/nutrition-sport-tarbes/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Préparation physique</category>
+      <description>Découvrez comment optimiser votre alimentation pour le sport à Tarbes et améliorer vos performances en toute sérénité.</description>
+    </item>
 
     <item>
       <title>Optimisez votre entraînement hivernal à Tarbes</title>
